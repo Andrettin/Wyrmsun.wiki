@@ -21,6 +21,7 @@ List of graphics:
 6. Siege Engine
 7. Cavalry (optional)
 8. Ship
+9. Worker
 
 **Icons**
 
