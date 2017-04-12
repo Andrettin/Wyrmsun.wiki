@@ -8,7 +8,18 @@ In the Wyrmsun universe a myriad of inhabited planets exist. Humans dwell on Ear
 
 Features:
 
-Retro-style graphics 3 playable civilizations, and a number of non-playable ones Scenarios playable on a huge map Dozens of units, buildings and technologies Personal names and traits for units Units can earn experience, being able to upgrade to new unit types or acquire new abilities upon level-up Persistent heroes, who carry over their level, abilities and items throughout scenarios Possibility to create your own custom persistent heroes Normal, magic-enchanted and unique items drop from enemies Very moddable game, with a built-in mod editor and Steam Workshop integration In-game encyclopedia, allowing players to learn more about the units, buildings and other elements of the game, as well as their historical and mythological sources of inspiration Wyrmsun's lore is based on history and mythology, and on the lore of other open-source fantasy games, such as Battle for Wesnoth.
+* Retro-style graphics 
+* 3 playable civilizations, and a number of non-playable ones 
+* Scenarios playable on a huge map 
+* Dozens of units, buildings and technologies 
+* Personal names and traits for units 
+* Units can earn experience, being able to upgrade to new unit types or acquire new abilities upon level-up 
+* Persistent heroes, who carry over their level, abilities and items throughout scenarios 
+* Possibility to create your own custom persistent heroes 
+* Normal, magic-enchanted and unique items drop from enemies 
+* Very moddable game, with a built-in mod editor and Steam Workshop integration 
+* In-game encyclopedia, allowing players to learn more about the units, buildings and other elements of the game, as well as their historical and mythological sources of inspiration 
+* Wyrmsun's lore is based on history and mythology, and on the lore of other open-source fantasy games, such as Battle for Wesnoth.
 
 Getting Wyrmsun on Steam (http://store.steampowered.com/app/370070) provides you with benefits such as streamlined installation, automatic updates and Steam Workshop integration.
 
