@@ -1,14 +1,18 @@
 **What graphics needed for the Latin to be playable.** 
 
 List of graphics:
+
 **Structures**
+
 1. Market
 2. Tier 1 and 2 Towers
 3. Stronghold
 4. Temple
 5. Dock
 6. Lumber Mill
+
 **Units**
+
 1. Hoplite
 2. Legionary
 3. Spearman
@@ -17,7 +21,9 @@ List of graphics:
 6. Siege Engine
 7. Cavalry (optional)
 8. Ship
+
 **Icons**
+
 1. Hoplite Icon
 2. Legionary Icon
 3. Spearman Icon
@@ -27,6 +33,7 @@ List of graphics:
 7. Priest ICon
 
 **Optional Graphics**
+
 * Centurion (Leader unit)
 * Mercenaries (because Roman Empire relies on some auxiliaries)
 * 2nd Cavalry?
