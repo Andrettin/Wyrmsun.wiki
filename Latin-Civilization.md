@@ -30,8 +30,11 @@ List of graphics:
 3. Spearman Icon
 4. Priest
 5. Siege Engine Icon
-6. Cavalry ICon
-7. Priest ICon
+6. Cavalry Icon
+7. Priest Icon
+8. Worker Icon
+9. Upgrades Icon (T1/T2 Swords and Shields)
+10. Coinage Icon
 
 **Optional Graphics**
 
