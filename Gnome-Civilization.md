@@ -36,5 +36,5 @@ List of graphics:
 
 **Optional Graphics**
 
-* Mercenaries Units and Icons (because Roman Empire relies on some auxiliaries)
+* Mercenaries Units and Icons?
 * 2nd Cavalry Unit and Icon?
