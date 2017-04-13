@@ -33,8 +33,14 @@ List of graphics:
 6. Cavalry Icon
 7. Priest Icon
 8. Worker Icon
-9. Upgrades Icon (T1/T2 Swords and Shields)
+9. Upgrades Icons (T1-3 Swords, Projectiles and Shields)
 10. Coinage Icon
+
+**UI**
+1. Interface Graphics
+2. Cursor
+3. Return Goods button
+4. Partol Icon
 
 **Optional Graphics**
 
