@@ -1,3 +1,7 @@
+**Playstyle?**
+
+Need Ideas and Suggestions for how the Gnomes will play
+
 **What graphics needed for the Gnomes to be playable.** 
 
 List of graphics:
