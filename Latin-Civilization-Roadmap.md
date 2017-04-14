@@ -1,3 +1,8 @@
+**PlayStyle?**
+
+Need Ideas and suggestions for how the Latins will play?
+
+
 **What graphics needed for the Latin to be playable.** 
 
 List of graphics:
