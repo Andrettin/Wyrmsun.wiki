@@ -7,7 +7,3 @@ During the Iron Age, Germanic peoples splits off into three different groups - T
 **Tech Tree**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/81471091777958328/5B8A69425B604FDD9618FEF07095C9B87F1944B6/)
-
-**Playstyle**
-
-Need help with this! give out suggestions and ideas to make them feel right and different.
