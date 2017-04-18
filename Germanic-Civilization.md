@@ -7,7 +7,3 @@ During the late Stone Age, Indo-Europeans migrated from the Pontic steppes to a 
 **Tech Tree**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/81471091777958248/A8A4C003A3A1B7DCBBC1957AFE428D23C1988659/)
-
-**Playstyle**
-
-Need help with this! give out suggestions and ideas to make them feel right and different.
