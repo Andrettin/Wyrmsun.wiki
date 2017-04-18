@@ -1,7 +1,5 @@
 Welcome to the Wyrmsun wiki!
 
-Andrettin is the sole developer and creator of this game
-
 Wyrmsun is an open-source RTS game which features elements of mythology, history and fiction.
 
 In the Wyrmsun universe a myriad of inhabited planets exist. Humans dwell on Earth, while dwarves inhabit Nidavellir and elves nourish the world of Alfheim. These peoples struggle to carve a place for themselves with their tools of stone, bronze and iron. And perhaps one day they will meet one another, beyond the stars...
